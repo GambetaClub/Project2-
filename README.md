@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.svg" width="96" height="96" alt="Project2- icon"></p>
+
 <div align="center">
 
 # Live Chat (Project 2)
